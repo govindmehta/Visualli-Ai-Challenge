@@ -4,9 +4,9 @@ An interactive web application for visualizing hierarchical data through smooth,
 
 ## Demo Video
 
-[![Watch Demo](https://img.shields.io/badge/▶️-Watch_Demo-red?style=for-the-badge)](# "Video coming soon")
 
-*Video demonstration coming soon*
+https://github.com/user-attachments/assets/1124131d-0d3d-4441-8c1c-a58b0715bbd3
+
 
 ## Overview
 
