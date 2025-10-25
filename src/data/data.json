@@ -1,0 +1,89 @@
+{
+  "layers": [
+    {
+      "id": "root",
+      "color": "#d4a373",
+      "nodes": [
+        { "id": "evaporation", "label": "1. Evaporation", "radius": 80, "color": "#60a5fa", "child": "evaporation_detail" },
+        { "id": "condensation", "label": "2. Condensation", "radius": 80, "color": "#60a5fa", "child": "condensation_detail" },
+        { "id": "precipitation", "label": "3. Precipitation", "radius": 80, "color": "#60a5fa", "child": "precipitation_detail" },
+        { "id": "collection", "label": "4. Collection", "radius": 80, "color": "#60a5fa", "child": "collection_detail" }
+      ]
+    },
+    {
+      "id": "evaporation_detail",
+      "color": "#60a5fa",
+      "nodes": [
+        { "id": "solar_energy", "label": "Solar Energy", "radius": 70, "color": "#fbbf24", "child": "solar_process" },
+        { "id": "surface_water", "label": "Surface Water", "radius": 65, "color": "#3b82f6", "child": "water_sources" },
+        { "id": "transpiration", "label": "Transpiration", "radius": 60, "color": "#34d399" }
+      ]
+    },
+    {
+      "id": "condensation_detail",
+      "color": "#60a5fa",
+      "nodes": [
+        { "id": "cloud_formation", "label": "Cloud Formation", "radius": 75, "color": "#cbd5e1" },
+        { "id": "cooling", "label": "Air Cooling", "radius": 65, "color": "#93c5fd" },
+        { "id": "nuclei", "label": "Condensation Nuclei", "radius": 55, "color": "#e0e7ff" }
+      ]
+    },
+    {
+      "id": "precipitation_detail",
+      "color": "#60a5fa",
+      "nodes": [
+        { "id": "rain", "label": "Rain", "radius": 70, "color": "#3b82f6" },
+        { "id": "snow", "label": "Snow", "radius": 70, "color": "#f0f9ff" },
+        { "id": "hail", "label": "Hail", "radius": 60, "color": "#dbeafe" },
+        { "id": "sleet", "label": "Sleet", "radius": 55, "color": "#bfdbfe" }
+      ]
+    },
+    {
+      "id": "collection_detail",
+      "color": "#60a5fa",
+      "nodes": [
+        { "id": "rivers", "label": "Rivers", "radius": 75, "color": "#0ea5e9", "child": "river_system" },
+        { "id": "lakes", "label": "Lakes", "radius": 70, "color": "#06b6d4" },
+        { "id": "oceans", "label": "Oceans", "radius": 80, "color": "#0284c7", "child": "ocean_zones" },
+        { "id": "groundwater", "label": "Groundwater", "radius": 65, "color": "#0369a1" }
+      ]
+    },
+    {
+      "id": "solar_process",
+      "color": "#fbbf24",
+      "nodes": [
+        { "id": "uv_radiation", "label": "UV Radiation", "radius": 60, "color": "#f59e0b" },
+        { "id": "infrared", "label": "Infrared Heat", "radius": 60, "color": "#fb923c" },
+        { "id": "visible_light", "label": "Visible Light", "radius": 55, "color": "#fde047" }
+      ]
+    },
+    {
+      "id": "water_sources",
+      "color": "#3b82f6",
+      "nodes": [
+        { "id": "ocean_surface", "label": "Ocean Surface", "radius": 75, "color": "#1e40af" },
+        { "id": "lake_surface", "label": "Lake Surface", "radius": 65, "color": "#3b82f6" },
+        { "id": "river_surface", "label": "River Surface", "radius": 60, "color": "#60a5fa" },
+        { "id": "soil_moisture", "label": "Soil Moisture", "radius": 55, "color": "#93c5fd" }
+      ]
+    },
+    {
+      "id": "river_system",
+      "color": "#0ea5e9",
+      "nodes": [
+        { "id": "tributaries", "label": "Tributaries", "radius": 65, "color": "#22d3ee" },
+        { "id": "main_channel", "label": "Main Channel", "radius": 70, "color": "#06b6d4" },
+        { "id": "delta", "label": "River Delta", "radius": 60, "color": "#67e8f9" }
+      ]
+    },
+    {
+      "id": "ocean_zones",
+      "color": "#0284c7",
+      "nodes": [
+        { "id": "surface_zone", "label": "Surface Zone", "radius": 70, "color": "#38bdf8" },
+        { "id": "twilight_zone", "label": "Twilight Zone", "radius": 65, "color": "#0284c7" },
+        { "id": "deep_ocean", "label": "Deep Ocean", "radius": 70, "color": "#075985" }
+      ]
+    }
+  ]
+}
